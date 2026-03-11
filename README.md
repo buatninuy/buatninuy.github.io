@@ -1,0 +1,1 @@
+# buatninuy.github.io
